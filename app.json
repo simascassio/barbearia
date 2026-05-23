@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Barbearia João",
+    "slug": "barbearia-joao",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0d0d0d"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.barbeariajoao.app"
+    },
+    "android": {
+      "package": "com.barbeariajoao.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0d0d0d"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
